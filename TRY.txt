@@ -1,0 +1,43 @@
+ONE CHARACTER WIDER    |    Pencil exercise    |    PliQuartz
+
+Use this sheet and a pencil. Width is the number of slots per line.
+Keep the French text exactly as printed.
+
+A    Le gentil ma|gicien ré|conforte Jo
+B    Le gentil ma|gicien ré|conforte Jo.
+
+Both mean "The kind magician comforts Jo". Ignore the labels A and B
+and the spaces after them.
+
+Each letter takes one slot, including é. A space, a period and a printed
+hyphen (-) each take one slot. A vertical bar (|) marks the only place
+where that word may split. The bar itself takes no space.
+
+1. Predict separately for A and B. Will widening the setting from 12
+   to 13 slots give you fewer lines, the same number or more lines?
+
+2. Start at the left. Keep a word whole whenever it fits on the current
+   line. Keep punctuation with its word. Use one space between words
+   on the same line and no space at either end.
+
+   If a marked word does not fit, try the part before the bar plus a
+   hyphen. Count the space before that part too. If it fits, you must
+   split there, even on the first line. The only exception is when the
+   previous line already ends in a hyphen. After a split, start the
+   next line with the rest of the word, flush left.
+
+   If you can neither fit nor split the word, carry it whole to the
+   next line. Never revise a finished line.
+
+3. Write all four layouts. Record the length of each line and mark
+   every split you considered but could not use. Give the reason.
+
+   Width rulers
+   123456789012       1234567890123
+
+4. Use B at width 13. Remove just the first bar, keeping every letter
+   and the punctuation. Predict what will change, then set the text.
+   Go back to the original B and remove just the other bar. Predict
+   and set it again. Record both layouts.
+
+Keep your first predictions, exact lines and first point of doubt.

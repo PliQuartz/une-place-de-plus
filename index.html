@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'">
+<title>Une place de plus · PliQuartz</title>
+<meta name="description" content="Un titre de trois lignes, une case de plus. Essayez quatre textes et remontez à la première coupure qui change.">
+<link rel="icon" href="roi.svg" type="image/svg+xml">
+<link rel="stylesheet" href="epreuve.css">
+<script defer src="composition.js"></script>
+<script defer src="epreuve.js"></script>
+</head>
+<body>
+<header>
+  <p><strong>PliQuartz</strong> <span data-en="Type proof">Épreuve de composition</span></p>
+  <nav>
+    <a id="paper" href="ESSAI.txt" data-en="Pencil trial">Essai papier</a>
+    <a id="locale" href="#en" lang="en" hreflang="en">English</a>
+  </nav>
+</header>
+<main>
+ <h1 data-en="One character wider">Une place de plus</h1>
+ <p class="intro" id="intro">Il reste trois lignes pour le titre. Que se passe-t-il si on élargit la colonne d’un caractère ?</p>
+ <noscript>Activez JavaScript pour composer le texte ou utilisez <a href="ESSAI.txt">la feuille au crayon</a>. <a href="TRY.txt" lang="en">Try it with a pencil in English.</a></noscript>
+ <div id="atelier" hidden>
+  <div class="menu">
+    <label for="cas" data-en="Text">Texte</label>
+    <select id="cas" autocomplete="off"></select>
+    <button id="reset" data-en="Start over">Recommencer</button>
+  </div>
+  <section id="presse" aria-label="Épreuve" data-mesure="9">
+    <img class="animal petit" alt="" src="lapereau.svg">
+    <div class="centre">
+     <p id="original" lang="fr"></p>
+     <p class="indice"><span id="indicatif"></span></p>
+     <div class="forme">
+       <figure class="colonne" id="avant">
+         <h2></h2>
+         <div class="regle" aria-hidden="true"></div>
+         <pre lang="fr"></pre>
+         <figcaption></figcaption>
+       </figure>
+       <span aria-hidden="true" class="fleche">→</span>
+       <figure class="colonne" id="apres">
+         <h2></h2>
+         <div class="regle" aria-hidden="true"></div>
+         <div class="empreinte">
+           <pre lang="fr"></pre>
+           <button id="decouvrir" type="button" aria-labelledby="voir"><span data-en="Show me without guessing">Voir sans prédire</span></button>
+         </div>
+         <figcaption></figcaption>
+       </figure>
+     </div>
+    </div>
+    <img class="animal roi" alt="" src="roi.svg">
+  </section>
+  <section class="manette">
+    <fieldset id="pari">
+      <legend data-en="Will the wider column take…">La colonne élargie prendra…</legend>
+      <div>
+        <button data-bet="-1" data-en="Fewer lines">Moins de lignes</button>
+        <button data-bet="0" data-en="As many">Autant</button>
+        <button data-bet="1" data-en="More lines">Plus de lignes</button>
+      </div>
+    </fieldset>
+    <button id="voir" type="button" data-en="Show me without guessing">Voir sans prédire</button>
+    <div id="resultat" hidden>
+      <h2 id="bilan" tabindex="-1"></h2>
+      <p id="cause"></p>
+      <section id="retouches" aria-labelledby="corriger">
+       <h3 id="corriger" data-en="Try a change">Essayer une retouche</h3>
+       <div id="marques"></div>
+       <label class="suite"><input id="suite" type="checkbox" autocomplete="off"> <span data-en="Allow two lines in a row to end in a hyphen">Autoriser deux fins de ligne avec un trait à la suite</span></label>
+      </section>
+      <button id="suivant"></button>
+    </div>
+    <p class="sr" id="annonce" aria-live="polite" aria-atomic="true"></p>
+  </section>
+  <section class="notice" aria-labelledby="regles">
+    <h2 id="regles" data-en="The rule">La règle</h2>
+    <div>
+      <p data-en="One slot per letter, space, full stop or printed hyphen. The vertical bars mark possible splits and take no space. Use one space between words and none at the edges.">Une place par lettre, espace, point ou trait imprimé. Les barres verticales marquent les coupures possibles et ne prennent aucune place. Un espace entre les mots, aucun au bord.</p>
+      <p data-en="Keep a word whole if it fits. Otherwise, if the first part and the hyphen fit, take the split, even on the first line. Start the next line with the rest of the word.">Gardez chaque mot entier s’il tient. Sinon, si le début du mot et le trait tiennent, coupez, même sur la première ligne. Commencez la suivante par la fin du mot.</p>
+      <p id="exception"></p>
+      <p class="traduction" id="traduction" lang="en" hidden></p>
+    </div>
+  </section>
+ </div>
+ <details id="mesures" hidden>
+  <summary data-en="What happened with twelve other texts?">Et sur douze autres textes ?</summary>
+  <p data-en="These short texts came first. We widened each from 12 to 40 slots, one slot at a time. The example with the rabbit was constructed afterwards.">Ces brèves ont été écrites en premier. Nous les avons composées de 12 à 40 places, une place de plus à chaque essai. Le cas du lapin a été construit ensuite.</p>
+  <p class="constante"><strong data-en="Changes to the headline do not affect these measurements.">Les retouches du titre ne changent pas ces mesures.</strong> <span data-en="Here, two lines in a row cannot both end in a hyphen.">Ici, deux lignes de suite ne peuvent pas finir toutes deux par un trait.</span></p>
+  <p id="totaux"></p>
+  <div class="essai">
+    <label for="breve" data-en="Short text">Brève</label>
+    <select id="breve"></select>
+    <label for="largeur" data-en="Width">Largeur</label>
+    <select id="largeur"></select>
+  </div>
+  <p id="difference" role="status"></p>
+  <div class="colonnes">
+    <figure><figcaption id="depart"></figcaption><pre id="a" lang="fr" aria-labelledby="depart"></pre></figure>
+    <figure><figcaption id="arrivee"></figcaption><pre id="b" lang="fr" aria-labelledby="arrivee"></pre></figure>
+  </div>
+  <p data-en="This is a fixed-width model with manual break marks. Line count alone does not measure readability. The trial describes no particular typesetting program.">Ce modèle utilise des lettres de même largeur et des repères manuels. La hauteur seule ne mesure pas le confort de lecture. L’essai ne décrit aucun logiciel en particulier.</p>
+ </details>
+</main>
+<footer>
+ <a id="preuve" href="https://github.com/PliQuartz/une-place-de-plus/blob/main/PREUVE.md" data-en="Proof and limits">Preuve et limites</a>
+ <a href="https://github.com/PliQuartz/une-place-de-plus" data-en="Code and data">Code et données</a>
+ <a href="https://github.com/PliQuartz/une-place-de-plus/releases/download/v1.0.0/une-place-de-plus-1.0.0.zip" data-en="Offline ZIP">ZIP hors ligne</a>
+ <a href="https://github.com/PliQuartz/une-place-de-plus/issues" data-en="Report a problem">Signaler un écart</a>
+</footer>
+</body>
+</html>

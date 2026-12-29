@@ -1,0 +1,43 @@
+UNE PLACE DE PLUS    |    Essai de composition    |    PliQuartz
+
+Ne prendre que cette feuille et un crayon. Les textes sont fictifs.
+La largeur est le nombre de caractères disponibles sur chaque ligne.
+
+A    Le gentil ma|gicien ré|conforte Jo
+B    Le gentil ma|gicien ré|conforte Jo.
+
+Un accent fait partie de sa lettre. Un espace intérieur, un point
+et un trait de coupure valent chacun une place. Le signe | marque
+une possibilité de coupe et n'occupe aucune place. Les lettres A
+et B et l'espace qui les suit sont des étiquettes, hors du texte.
+
+1. Avant de composer, prédire pour chaque texte si passer de 12
+   à 13 places par ligne donnera moins, autant ou plus de lignes.
+
+2. Poser les mots en partant de la gauche. Garder entier tout mot
+   qui tient. Insérer un seul espace entre deux mots et aucun en
+   début ou en fin de ligne. Garder la ponctuation avec son mot.
+
+   Si le mot ne tient pas et porte un |, essayer la partie avant
+   le repère avec un trait - en plus. Compter l'espace qui précède
+   cette partie. Si elle tient avec son trait, couper obligatoirement,
+   même en première ligne, sauf si la ligne juste au-dessus finit déjà
+   par un trait. Après une coupe, commencer la ligne suivante par la
+   fin du mot, sans espace.
+
+   Si le mot ne tient pas et ne peut pas être coupé, le reporter
+   entier. Ne jamais revenir sur une ligne terminée.
+
+3. Relever les quatre compositions. Noter à droite la longueur de
+   chaque ligne et signaler chaque coupure essayée mais refusée.
+
+   Règles de comptage
+   123456789012       1234567890123
+
+4. À 13 places, supprimer un seul repère | du texte B, sans enlever
+   de lettre. Prédire l'effet, recomposer, puis repartir du texte B
+   original et essayer l'autre repère. Noter les deux résultats.
+
+Conserver les premières prédictions, les lignes exactes et le premier
+point de doute. Aucune connaissance des règles d'un logiciel n'est
+nécessaire.
